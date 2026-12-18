@@ -63,6 +63,30 @@
     <ClInclude Include="TestUsers.h">
       <Filter>Header Files\tests</Filter>
     </ClInclude>
+    <ClInclude Include="Violation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ViolationController.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ViolationStorage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ViolationView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Fine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FineCalculator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TestViolations.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Notification.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
