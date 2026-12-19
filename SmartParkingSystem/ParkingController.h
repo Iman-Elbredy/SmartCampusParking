@@ -147,7 +147,7 @@ public:
         return true;
     }
 
-    // Opens the gate only if the permit is active and a space is free.
+    // Opens the gate only if the permit is active, a space is free, and the gate exists.
     // Otherwise it sends a close signal. Returns true if the car may enter.
     bool processEntry(int gateId, bool permitActive) {
         if (permitActive == true && getAvailableCount() > 0 && findGate(gateId) != nullptr) {
